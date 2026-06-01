@@ -6,8 +6,8 @@ use Illuminate\Database\Eloquent\Model;
 
 class Categoria extends Model
 {
-    //
-    public $fillable = [
+    // Cambiamos 'public' por 'protected' para que Laravel lo reconozca correctamente
+    protected $fillable = [
         'nombre',
         'descripcion'
     ];
